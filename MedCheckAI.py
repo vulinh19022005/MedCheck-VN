@@ -254,7 +254,7 @@ with tab3:
         st.session_state.is_admin = False
 
     if not st.session_state.is_admin:
-        pwd = st.text_input("Nhập mật khẩu Admin để mở khóa:", type="password", placeholder="Mật khẩu mặc định: admin123")
+        pwd = st.text_input("Nhập mật khẩu Admin để mở khóa:", type="password", placeholder="Hãy nhập mật khẩu")
         if st.button("🔓 Đăng nhập Admin"):
             if pwd == ADMIN_PASSWORD:
                 st.session_state.is_admin = True
