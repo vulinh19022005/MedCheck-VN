@@ -87,7 +87,7 @@ with col_logo:
     st.image("logo1.png", width=65)  # <-- Chỉnh số 65 to/nhỏ tùy ý bạn
 with col_title:
     st.title("MedCheck VN")
-st.caption(f"Hệ thống tra cứu tương tác thuốc & tham khảo theo hồ sơ (Đang nạp **{len(DRUGS)}** loại thuốc & **{len(INTERACTIONS)}** cặp tương tác)")
+st.caption(f"Hệ thống tra cứu tương tác thuốc & tham khảo theo hồ sơ (Đã nạp **{len(DRUGS)}** loại thuốc & **{len(INTERACTIONS)}** cặp tương tác)")
 
 tab1, tab2, tab3 = st.tabs([
     "🔍 Tra cứu Tương tác Thuốc",
